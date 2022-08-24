@@ -5,6 +5,7 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 
 ## Student
 Test, Cofc: [github](https://github.com/CofCtest)
+
 VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
 ## Team
