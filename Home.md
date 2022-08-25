@@ -6,8 +6,7 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 ## Student
 Test, Cofc: [github](https://github.com/CofCtest)
 
-Blanco Chavez, Michael: [github] (https://github.com/MigueBlanc)
-
+Blanco Chavez, Michael: [github](https://github.com/MigueBlanc)
 Nima, Bahrami: [github](https://github.com/66Nima66)
 
 DesMarteau, Cooper: [github](https://github.com/cooperdesmart)
