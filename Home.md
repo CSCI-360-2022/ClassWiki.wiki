@@ -6,6 +6,8 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 ## Student
 Test, Cofc: [github](https://github.com/CofCtest)
 
+DesMarteau, Cooper: [github](https://github.com/cooperdesmart)
+
 Duvall, Brooke: [github](https://github.com/BearsAreAwsome)
 
 Hackett, Grayson: [github](https://github.com/GraysonHackett)
@@ -15,5 +17,7 @@ VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 Onwumelu, Adaora: [github](https://github.com/adybabe1)
 
 Lloyd, John: [github](https://github.com/jlloyd647)
+
+
 
 ## Team
