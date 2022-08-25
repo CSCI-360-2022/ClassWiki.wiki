@@ -24,7 +24,7 @@ Perry, Catherine: [github](https://github.com/sialoquentbooger)
 
 VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
-
+Varnes, Trent: [github](https://github.com/TrentVarnes)
 
 
 
