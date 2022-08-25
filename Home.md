@@ -12,12 +12,16 @@ Duvall, Brooke: [github](https://github.com/BearsAreAwsome)
 
 Hackett, Grayson: [github](https://github.com/GraysonHackett)
 
-VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
+Lloyd, John: [github](https://github.com/jlloyd647)
 
 Onwumelu, Adaora: [github](https://github.com/adybabe1)
 
-Lloyd, John: [github](https://github.com/jlloyd647)
+Perry, Catherine: [github] (https://github.com/sialoquentbooger)
 
-Razzi, Pierson: [github](https://github.com/piersonrazzi)
+VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
+
+
+
+
 
 ## Team
