@@ -16,7 +16,7 @@ Lloyd, John: [github](https://github.com/jlloyd647)
 
 Onwumelu, Adaora: [github](https://github.com/adybabe1)
 
-Perry, Catherine: [github] (https://github.com/sialoquentbooger)
+Perry, Catherine: [github](https://github.com/sialoquentbooger)
 
 VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
