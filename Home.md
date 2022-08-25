@@ -12,4 +12,6 @@ Hackett, Grayson: [github](https://github.com/GraysonHackett)
 
 VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
+Onwumelu, Adaora: [github](https://github.com/adybabe1)
+
 ## Team
