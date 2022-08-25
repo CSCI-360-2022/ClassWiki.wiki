@@ -26,6 +26,8 @@ Onwumelu, Adaora: [github](https://github.com/adybabe1)
 
 Perry, Catherine: [github](https://github.com/sialoquentbooger)
 
+Robert Stenback: [github](https://github.com/Mythicshade)
+
 VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
 Varnes, Trent: [github](https://github.com/TrentVarnes)
