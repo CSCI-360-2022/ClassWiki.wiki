@@ -8,6 +8,8 @@ Test, Cofc: [github](https://github.com/CofCtest)
 
 Duvall, Brooke: [github](https://github.com/BearsAreAwsome)
 
+Hackett, Grayson: [github](https://github.com/GraysonHackett)
+
 VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
 ## Team
