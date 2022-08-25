@@ -12,6 +12,8 @@ Duvall, Brooke: [github](https://github.com/BearsAreAwsome)
 
 Hackett, Grayson: [github](https://github.com/GraysonHackett)
 
+Jones, Christion: [github](https://github.com/Christion117)
+
 Lloyd, John: [github](https://github.com/jlloyd647)
 
 Onwumelu, Adaora: [github](https://github.com/adybabe1)
