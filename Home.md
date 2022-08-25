@@ -7,6 +7,7 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 Test, Cofc: [github](https://github.com/CofCtest)
 
 Duvall, Brooke: [github](https://github.com/BearsAreAwsome)
+
 VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
 ## Team
