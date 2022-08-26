@@ -25,6 +25,8 @@ Ledbetter, Wright: [github](https://github.com/ledbetterw)
 
 Lloyd, John: [github](https://github.com/jlloyd647)
 
+Nesbitt, Montrel: [github](https://github.com/Montrel-code)
+
 Onwumelu, Adaora: [github](https://github.com/adybabe1)
 
 Perry, Catherine: [github](https://github.com/sialoquentbooger)
