@@ -10,6 +10,8 @@ Blanco Chavez, Michael: [github](https://github.com/MigueBlanc)
 
 Nima, Bahrami: [github](https://github.com/66Nima66)
 
+Chandler, Anil: [github](https://github.com/Chandlerja23)
+
 DesMarteau, Cooper: [github](https://github.com/cooperdesmart)
 
 Duvall, Brooke: [github](https://github.com/BearsAreAwsome)
