@@ -35,7 +35,7 @@ VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
 Varnes, Trent: [github](https://github.com/TrentVarnes)
 
-Razzi, Pierson: [github] (https://github.com/piersonrazzi)
+Razzi, Pierson: [github](https://github.com/piersonrazzi)
 
 
 ## Team
