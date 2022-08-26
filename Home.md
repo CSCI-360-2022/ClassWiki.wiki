@@ -39,5 +39,7 @@ Varnes, Trent: [github](https://github.com/TrentVarnes)
 
 Razzi, Pierson: [github](https://github.com/piersonrazzi)
 
+Trezza, Gabriel: [github](https://github.com/gabrieltrezza)
+
 
 ## Team
