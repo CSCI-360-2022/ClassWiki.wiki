@@ -4,7 +4,6 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 
 
 ## Student
-Test, Cofc: [github](https://github.com/CofCtest)
 
 Blanco Chavez, Michael: [github](https://github.com/MigueBlanc)
 
