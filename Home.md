@@ -33,15 +33,16 @@ Onwumelu, Adaora: [github](https://github.com/adybabe1)
 
 Perry, Catherine: [github](https://github.com/sialoquentbooger)
 
+Razzi, Pierson: [github](https://github.com/piersonrazzi)
+
 Stenback, Robert: [github](https://github.com/Mythicshade)
+
+Trezza, Gabriel: [github](https://github.com/gabrieltrezza)
 
 VanDenburgh, Anabelle: [github](https://github.com/sn0wm3)
 
 Varnes, Trent: [github](https://github.com/TrentVarnes)
 
-Razzi, Pierson: [github](https://github.com/piersonrazzi)
-
-Trezza, Gabriel: [github](https://github.com/gabrieltrezza)
 
 
 ## Team
