@@ -7,9 +7,9 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 
 Aleckovic, Edin: [github](https://github.com/aleckovice)
 
-Blanco Chavez, Michael: [github](https://github.com/MigueBlanc)
+Bahrami, Nima: [github](https://github.com/66Nima66)
 
-Nima, Bahrami: [github](https://github.com/66Nima66)
+Blanco Chavez, Michael: [github](https://github.com/MigueBlanc)
 
 Chandler, Anil: [github](https://github.com/Chandlerja23)
 
