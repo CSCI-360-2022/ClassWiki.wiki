@@ -5,6 +5,8 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 
 ## Student
 
+Aleckovic, Edin: [github](https://github.com/aleckovice)
+
 Blanco Chavez, Michael: [github](https://github.com/MigueBlanc)
 
 Nima, Bahrami: [github](https://github.com/66Nima66)
